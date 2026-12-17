@@ -3,7 +3,7 @@ module harbormaster-drydock-template
 go 1.27.0
 
 require (
-	github.com/goharbormaster/harbormaster v0.0.0
+	github.com/goharbormaster/harbormaster v1.0.0
 	github.com/hashicorp/go-plugin v1.8.0
 )
 
@@ -22,8 +22,3 @@ require (
 	google.golang.org/grpc v1.83.1 // indirect
 	google.golang.org/protobuf v1.36.12-0.20260120151049-f2248ac996af // indirect
 )
-
-// Local development: build against a sibling harbormaster checkout.
-// (CI rewrites this replace to its own SDK checkout — see
-// .github/workflows/ci.yml.)
-replace github.com/goharbormaster/harbormaster => ../harbormaster
